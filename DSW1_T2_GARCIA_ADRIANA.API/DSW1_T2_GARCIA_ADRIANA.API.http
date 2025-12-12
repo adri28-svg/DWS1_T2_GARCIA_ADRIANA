@@ -1,0 +1,6 @@
+@DSW1_T2_GARCIA_ADRIANA.API_HostAddress = http://localhost:5287
+
+GET {{DSW1_T2_GARCIA_ADRIANA.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,15 @@
+D:\Adriana\CIBERTEC BELLAVISTA\DESARROLLO DE SERVICIOS WEB 1\Library.Domain\Library.Application\obj\Debug\net8.0\Library.Application.csproj.AssemblyReference.cache
+D:\Adriana\CIBERTEC BELLAVISTA\DESARROLLO DE SERVICIOS WEB 1\Library.Domain\Library.Application\obj\Debug\net8.0\Library.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\Adriana\CIBERTEC BELLAVISTA\DESARROLLO DE SERVICIOS WEB 1\Library.Domain\Library.Application\obj\Debug\net8.0\Library.Application.AssemblyInfoInputs.cache
+D:\Adriana\CIBERTEC BELLAVISTA\DESARROLLO DE SERVICIOS WEB 1\Library.Domain\Library.Application\obj\Debug\net8.0\Library.Application.AssemblyInfo.cs
+D:\Adriana\CIBERTEC BELLAVISTA\DESARROLLO DE SERVICIOS WEB 1\Library.Domain\Library.Application\obj\Debug\net8.0\Library.Application.csproj.CoreCompileInputs.cache
+D:\Adriana\CIBERTEC BELLAVISTA\DESARROLLO DE SERVICIOS WEB 1\Library.Domain\Library.Application\bin\Debug\net8.0\Library.Application.deps.json
+D:\Adriana\CIBERTEC BELLAVISTA\DESARROLLO DE SERVICIOS WEB 1\Library.Domain\Library.Application\bin\Debug\net8.0\Library.Application.dll
+D:\Adriana\CIBERTEC BELLAVISTA\DESARROLLO DE SERVICIOS WEB 1\Library.Domain\Library.Application\bin\Debug\net8.0\Library.Application.pdb
+D:\Adriana\CIBERTEC BELLAVISTA\DESARROLLO DE SERVICIOS WEB 1\Library.Domain\Library.Application\bin\Debug\net8.0\Library.Domain.dll
+D:\Adriana\CIBERTEC BELLAVISTA\DESARROLLO DE SERVICIOS WEB 1\Library.Domain\Library.Application\bin\Debug\net8.0\Library.Domain.pdb
+D:\Adriana\CIBERTEC BELLAVISTA\DESARROLLO DE SERVICIOS WEB 1\Library.Domain\Library.Application\obj\Debug\net8.0\Library..D137A66B.Up2Date
+D:\Adriana\CIBERTEC BELLAVISTA\DESARROLLO DE SERVICIOS WEB 1\Library.Domain\Library.Application\obj\Debug\net8.0\Library.Application.dll
+D:\Adriana\CIBERTEC BELLAVISTA\DESARROLLO DE SERVICIOS WEB 1\Library.Domain\Library.Application\obj\Debug\net8.0\refint\Library.Application.dll
+D:\Adriana\CIBERTEC BELLAVISTA\DESARROLLO DE SERVICIOS WEB 1\Library.Domain\Library.Application\obj\Debug\net8.0\Library.Application.pdb
+D:\Adriana\CIBERTEC BELLAVISTA\DESARROLLO DE SERVICIOS WEB 1\Library.Domain\Library.Application\obj\Debug\net8.0\ref\Library.Application.dll
